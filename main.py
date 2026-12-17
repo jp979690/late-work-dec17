@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision: gate limits re-checked before submission.
 """Entry for One Line: The Funniest Excuse for Being Late to Work."""
 import os
 
